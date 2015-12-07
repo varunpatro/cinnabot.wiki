@@ -1,4 +1,6 @@
 #Welcome to the cinnabot wiki!#
+This page serves to document how Cinnabot processes the data
+
 
 ##Objectives of Cinnabot##
 
@@ -20,6 +22,5 @@
 
 ###/spaces###
 1.NUSUSC Website
-
 
 
