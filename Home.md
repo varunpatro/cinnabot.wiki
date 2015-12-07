@@ -24,16 +24,16 @@ Node `5.0.0`
 ##Where does the data come from?##
 
 ###/psi:###
-1.NEA 
-2.PSI
+1. NEA 
+2. PSI
 
 ###/bus and /nusbus:###
-1.Comfortdelgro Service
-2.LTA
+1. Comfortdelgro Service
+2. LTA
 
 ###/events###
-1.NUSUSC Website
+1. NUSUSC Website
 
 ###/spaces###
-1.NUSUSC Website
+1. NUSUSC Website
 
