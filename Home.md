@@ -8,11 +8,16 @@ This page serves to document how Cinnabot processes the data and certain FAQs to
 
 ##System Requirements##
 
-Node    5.0.0
-
-
+Node `5.0.0`
 
 ##How do I install?##
+
+1. git clone to project directory
+2. npm install
+3. create a folder called private
+4. sign up for api-keys (Telegram,NEA,LTA)
+5. store api-keys in separate json files in /projectdir/private/
+6. npm start
 
 
 
@@ -31,5 +36,4 @@ Node    5.0.0
 
 ###/spaces###
 1.NUSUSC Website
-
 
