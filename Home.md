@@ -9,14 +9,23 @@ Be a one-stop service for residents, USP Students and NUS Telegram Users.
 `/psi`            - get the psi and weather conditions 
 
 `/bus`            - check bus timings for UTown and Dover road
+
 `/bus` <busstop>  - check bus timings for <busstop>
+
 `/nusbus`        - check bus timings for NUS buses
+
 `/dining`         - tell us how the food was
+
 `/spaces`         - view upcoming activities in USP spaces
+
 `/events`         - view upcoming USP events
+
 `/links`          - view useful links
+
 `/feedback`       - send suggestions and complaints
+
 `/stats`          - view key statistics
+
 `/register`       - register your NUS account with Cinnabot!
 
 
