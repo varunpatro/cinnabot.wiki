@@ -10,7 +10,7 @@ Be a one-stop service for residents, USP Students and NUS Telegram Users.
 
 `/bus`            - check bus timings for UTown and Dover road
 
-`/bus` <busstop>  - check bus timings for <busstop>
+`/bus <busstop>`  - check bus timings for `<busstop>`
 
 `/nusbus`        - check bus timings for NUS buses
 
