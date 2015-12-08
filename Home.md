@@ -3,10 +3,10 @@ This page serves to document how Cinnabot processes the data and certain FAQs to
 
 ##Objectives of Cinnabot##
 
-1.Be a one-stop service for residents, USP Students and NUS Telegram Users.
+Be a one-stop service for residents, USP Students and NUS Telegram Users.
 
 ##List of Supported Commands##
-`/psi`            - get the psi and weather conditions
+`/psi`            - get the psi and weather conditions 
 `/bus`            - check bus timings for UTown and Dover road
 `/bus` <busstop>  - check bus timings for <busstop>
 `/nusbus`        - check bus timings for NUS buses
