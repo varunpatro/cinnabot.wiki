@@ -37,7 +37,7 @@ Node `5.0.0`
 ##How do I install?##
 
 1. git clone to project directory
-2. `nom install`
+2. `npm install`
 3. create a folder called private
 4. sign up for api-keys (Telegram,NEA,LTA)
 5. store api-keys in separate json files in /projectdir/private/
@@ -48,15 +48,15 @@ Node `5.0.0`
 ##Where does the data come from?##
 
 ###/psi:###
-1. NEA 
-2. PSI
+1. NEA - Api sign up [here](https://www.nea.gov.sg/api/)
+2. PSI -
 
 ###/bus and /nusbus:###
-1. Comfortdelgro Service
-2. LTA
+1. Comfortdelgro Service - API [Link](http://nextbus.comfortdelgro.com.sg)
+2. LTA - Api sign up [here](http://www.mytransport.sg/content/mytransport/home/dataMall.html)
 
 ###/events###
-1. NUSUSC Website
+1. NUSUSC [Website](http://www.nususc.com)
 
 ###/spaces###
-1. NUSUSC Website
+1. NUSUSC [Website](http://www.nususc.com)
